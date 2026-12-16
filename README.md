@@ -7,24 +7,24 @@ Web PHP + MySQL, chạy bằng XAMPP 8.3.36 trên Windows 64-bit.
 | Mã nguồn web | thư mục `web/` |
 | Dữ liệu hiện tại | `qlsv_db.sql` |
 | Dữ liệu mẫu ban đầu | `web/database.sql` |
-| File cài XAMPP | mục **Releases** của repo này |
+| File cài XAMPP (chia 3 phần) | thư mục `installer/` |
 
 ## Cách mở trên máy chưa cài gì
 
 ### 1. Tải về
 1. Đăng nhập GitHub, mở repo này.
-2. Bấm **Code → Download ZIP** để tải mã nguồn.
-3. Vào **Releases** (cột bên phải), tải `xampp-windows-x64-8.3.36-0-VC16-installer.exe`.
+2. Bấm **Code → Download ZIP** (khoảng 190 MB, có đủ mọi thứ).
+3. Bấm chuột phải vào file ZIP → **Extract All** để giải nén toàn bộ.
 
 ### 2. Cài XAMPP
-1. Chạy file cài, bấm **Yes** khi Windows hỏi quyền.
-2. Giữ các lựa chọn mặc định và thư mục cài `C:\xampp`, bấm **Next** đến hết.
-3. Nếu báo thiếu `VCRUNTIME140.dll`, cài thêm https://aka.ms/vs/17/release/vc_redist.x64.exe rồi thử lại.
+1. Vào thư mục `installer`, chạy `GHEP_FILE_CAI.bat` và đợi hiện chữ **XONG**.
+2. Chạy file `xampp-windows-x64-8.3.36-0-VC16-installer.exe` vừa xuất hiện, bấm **Yes** khi Windows hỏi quyền. Nếu Windows cảnh báo, bấm **More info → Run anyway**.
+3. Giữ các lựa chọn mặc định và thư mục cài `C:\xampp`, bấm **Next** đến hết.
+4. Nếu báo thiếu `VCRUNTIME140.dll`, cài thêm https://aka.ms/vs/17/release/vc_redist.x64.exe rồi thử lại.
 
 ### 3. Chép web vào XAMPP
-1. Giải nén file ZIP.
-2. Chép thư mục `web` vào `C:\xampp\htdocs\`.
-3. Kiểm tra phải có đúng file `C:\xampp\htdocs\web\index.php`.
+1. Chép thư mục `web` vào `C:\xampp\htdocs\`.
+2. Kiểm tra phải có đúng file `C:\xampp\htdocs\web\index.php`.
 
 ### 4. Bật máy chủ
 Mở `C:\xampp\xampp-control.exe`, bấm **Start** ở **Apache** và **MySQL**. Cả hai phải hiện nền xanh.
